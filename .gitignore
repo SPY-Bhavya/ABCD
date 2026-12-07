@@ -42,4 +42,4 @@ next-env.d.ts
 # accidental Windows duplicates
 /.git copy/
 README copy.md
-config.bat
+.env*
